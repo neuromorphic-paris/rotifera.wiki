@@ -11,8 +11,19 @@ Connect first the computer on the buggy to his two 7.4V battery. Make sur that t
 To access the computer, launch a terminal (putty for example on windows). Then connect on : nuc@134.157.180.105   [mdp:nuc]
 You need to connect the computer to the lab network before. At the end, the programme embeded will be automatically launch when the computer switch on.
 
- 
+To launch the program, to need to write in the terminal : 
+
+cd /home/nuc/rotifera/buggy/arbiter/build
+./Release/arbiter &   [will make the program run in background task]
+
+Then the program on the computer is launch and will allow to receive communication. To allow wireless communication, you need to launch the python program. To do so, write in the terminal:
+
+cd /home/nuc/project
+python virtualRadioController.py
+
+You can now receive information from the base machine.
+
+Then you need to go in your computer's rotifera repository and launch with python in project\base the virtualRadioController
 
 
-
-On motors of the buggy you will find two wires orange and white pack together. You should connect the orange wire to the pin 22 and the white one to the pin 24 of the arduino. 
+Above motors of the buggy you will find two wires orange and white pack together. You should connect the orange wire to the pin 22 and the white one to the pin 24 of the arduino. 
