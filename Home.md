@@ -25,5 +25,16 @@ You can now receive information from the base machine.
 
 Then you need to go in your computer's rotifera repository and launch with python in project\base the virtualRadioController
 
+People need to install curses : http://www.lfd.uci.edu/~gohlke/pythonlibs/
+///
+Install wheel package. If you need more info about wheel click here.
+Go to this repository.
+Download a package with your python version, in example for python 3.4:
+curses-2.2-cp34-none-win_amd64.whl
+Install it (this command if for windows, in GNU/Linux install like other package)
+python -m pip install curses-2.2-cp34-none-win32.whl
+Just include in your python script:
+import curses 
+///
 
 Above motors of the buggy you will find two wires orange and white pack together. You should connect the orange wire to the pin 22 and the white one to the pin 24 of the arduino. 
