@@ -45,7 +45,27 @@ Then Enjoy !!!
 
 In order to create your application, you need to create two python files. One will stand in the nuc of the buggy (in the repertory "project" and the other in your own computer. Those two python program will allow the conversation of the input of your system (board, eye tracker, head tracker etc...) to the actuator on the buggy(speed, position of the wheel) . Lets have a look into the different function available:
 
+##On the Base
 
+
+
+##On the Buggy
+
+---
+import buggy #  -> Import the library able to decode message from the radio signal
+import time #  -> Import the library to manage time
+
+buggy.addMessageListener(my_program) # allow to instantiate a program which are launch each time the buggy receive a message from the radio signal
+
+def my_program(received_message)
+    # *****************
+    #    Your program
+    # *****************
+
+#You can decide the value of the received_message to chose what to do in your program.
+
+
+--
 
 # Expert Tutorial
 ## Organigramme of the system
