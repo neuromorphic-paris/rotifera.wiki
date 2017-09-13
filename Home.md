@@ -72,9 +72,9 @@ def my_program(received_message)
 
 #buggy.setSpeed(speed)
 
-   #setSpeed changes the buggy's wheels speed.
-   #Arguments:
-   #speed (integer): the buggy speed, must be in the range [-500, 500].
+      #setSpeed changes the buggy's wheels speed.
+      #Arguments:
+      #speed (integer): the buggy speed, must be in the range [-500, 500].
 
 #buggy.setPan(pan)
 
