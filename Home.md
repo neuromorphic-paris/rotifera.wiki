@@ -65,11 +65,13 @@ def my_program(received_message)
 #You can decide the value of the received_message to chose what to do in your program.
 
 #buggy.setDirection(direction) 
+
      #setDirection changes the buggy's wheels direction.
      #Arguments:
      #direction (integer): the buggy direction, must be in the range [-500, 500].
 
 #buggy.setSpeed(speed)
+
    #setSpeed changes the buggy's wheels speed.
    #Arguments:
    #speed (integer): the buggy speed, must be in the range [-500, 500].
@@ -81,6 +83,7 @@ def my_program(received_message)
        #pan (integer): the camera's pan angle, must be in the range [-500, 500].
 
 #buggy.setTilt(tilt)
+
     #setTilt changes the camera's tilt angle.
     #Arguments:
     #tilt (integer): the camera's tilt angle, must be in the range [-500, 500].
