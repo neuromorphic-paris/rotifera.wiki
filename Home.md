@@ -43,3 +43,12 @@ Then Enjoy !!!
 
 # Creating your own application
 
+In order to create your application, you need to create two python files. One will stand in the nuc of the buggy (in the repertory "project" and the other in your own computer. Those two python program will allow the conversation of the input of your system (board, eye tracker, head tracker etc...) to the actuator on the buggy(speed, position of the wheel) . Lets have a look into the different function available:
+
+
+
+# Expert Tutorial
+## Organigramme of the system
+## Details of the native Python file
+## Details of the C++ application
+## Details of the program on the Arduino Shield 
