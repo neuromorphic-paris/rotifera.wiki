@@ -38,3 +38,8 @@ import curses
 ///
 
 Above motors of the buggy you will find two wires orange and white pack together. You should connect the orange wire to the pin 22 and the white one to the pin 24 of the arduino. 
+
+Then Enjoy !!!
+
+# Creating your own application
+
