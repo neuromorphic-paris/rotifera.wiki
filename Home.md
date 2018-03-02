@@ -18,7 +18,7 @@ cd /home/nuc/rotifera/buggy/arbiter/build
 
 Then the program on the computer is launch and will allow to receive communication. To allow wireless communication, you need to launch the python program. To do so, write in the terminal:
 
-cd /home/nuc/project
+cd /home/nuc/projects
 python virtualRadioController.py
 
 You can now receive information from the base machine.
